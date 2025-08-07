@@ -23,5 +23,14 @@ System.out.println(myNum);
 Final Variables
 If you don't want others (or yourself) to overwrite existing values, use the final keyword (this will declare the variable as "final" or "constant", which means unchangeable and read-only):
  # Example:
+ 
 final int myNum = 15;
 myNum = 20;  // will generate an error: 
+ ## Other Types: 
+A demonstration of how to declare variables of other types:
+ # Example:
+int myNum = 5;
+float myFloatNum = 5.99f;
+char myLetter = 'D';
+boolean myBool = true;
+String myText = "Hello";
